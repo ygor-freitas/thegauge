@@ -1159,6 +1159,10 @@
   "icon": "https://coin-images.coingecko.com/coins/images/67905/large/succinct-logo.png?1754228574",
   "name": "Succinct"
  },
+ "PSG": {
+  "icon": "https://coin-images.coingecko.com/coins/images/11620/large/PSG.png",
+  "name": "Paris Saint-Germain Fan Token"
+ },
  "PUMP": {
   "icon": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
   "name": "Pump.fun"

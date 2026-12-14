@@ -1,22 +1,30 @@
 {
- "date": "2026-12-13",
- "generated_at": "2026-12-13T16:22:22.817753+00:00",
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T06:38:15.596910+00:00",
  "assets": [
   {
-   "symbol": "ACT",
-   "name": "Act I The AI Prophecy",
-   "sigma": 4.32,
-   "from_btc_pct": 0,
+   "symbol": "SAPIEN",
+   "name": "Sapien",
+   "sigma": 7.31,
+   "from_btc_pct": 12,
    "verdict": "Neutral",
-   "file": "ACT.png"
+   "file": "SAPIEN.png"
   },
   {
-   "symbol": "INIT",
-   "name": "Initia",
-   "sigma": 3.59,
-   "from_btc_pct": 2,
-   "verdict": "Strong Uptrend",
-   "file": "INIT.png"
+   "symbol": "MIRA",
+   "name": "Mira",
+   "sigma": 6.43,
+   "from_btc_pct": 40,
+   "verdict": "Neutral",
+   "file": "MIRA.png"
+  },
+  {
+   "symbol": "HEI",
+   "name": "Heima",
+   "sigma": 2.74,
+   "from_btc_pct": 17,
+   "verdict": "Oversold",
+   "file": "HEI.png"
   }
  ]
 }

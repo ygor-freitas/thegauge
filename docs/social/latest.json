@@ -1,38 +1,62 @@
 {
- "date": "2026-12-14",
- "generated_at": "2026-12-15T02:53:38.726833+00:00",
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T22:56:25.379858+00:00",
  "assets": [
   {
-   "symbol": "SAPIEN",
-   "name": "Sapien",
-   "sigma": 7.31,
-   "from_btc_pct": 12,
-   "verdict": "Neutral",
-   "file": "SAPIEN.png"
+   "symbol": "FRAX",
+   "name": "Legacy Frax Dollar",
+   "sigma": 28.29,
+   "from_btc_pct": 5,
+   "verdict": "Overbought",
+   "file": "FRAX.png"
   },
   {
-   "symbol": "MIRA",
-   "name": "Mira",
-   "sigma": 6.43,
-   "from_btc_pct": 40,
-   "verdict": "Neutral",
-   "file": "MIRA.png"
-  },
-  {
-   "symbol": "HEI",
-   "name": "Heima",
-   "sigma": 2.74,
-   "from_btc_pct": 17,
+   "symbol": "PNUT",
+   "name": "Peanut the Squirrel",
+   "sigma": 8.46,
+   "from_btc_pct": 30,
    "verdict": "Oversold",
-   "file": "HEI.png"
+   "file": "PNUT.png"
   },
   {
-   "symbol": "BANK",
-   "name": "Lorenzo Protocol",
-   "sigma": 2.51,
+   "symbol": "ARK",
+   "name": "ARK",
+   "sigma": 7.26,
+   "from_btc_pct": 10,
+   "verdict": "Neutral",
+   "file": "ARK.png"
+  },
+  {
+   "symbol": "CFG",
+   "name": "Centrifuge",
+   "sigma": 5.07,
+   "from_btc_pct": 19,
+   "verdict": "Oversold",
+   "file": "CFG.png"
+  },
+  {
+   "symbol": "EDEN",
+   "name": "OpenEden",
+   "sigma": 4.16,
+   "from_btc_pct": 3,
+   "verdict": "Neutral",
+   "file": "EDEN.png"
+  },
+  {
+   "symbol": "LUMIA",
+   "name": "Lumia",
+   "sigma": 3.37,
    "from_btc_pct": 24,
    "verdict": "Oversold",
-   "file": "BANK.png"
+   "file": "LUMIA.png"
+  },
+  {
+   "symbol": "DODO",
+   "name": "DODO",
+   "sigma": 2.7,
+   "from_btc_pct": 9,
+   "verdict": "Overbought",
+   "file": "DODO.png"
   }
  ]
 }

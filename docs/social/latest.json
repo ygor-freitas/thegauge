@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T10:11:17.087756+00:00",
+ "generated_at": "2026-12-16T19:58:57.977677+00:00",
  "assets": [
   {
    "symbol": "VTHO",
@@ -11,12 +11,44 @@
    "file": "VTHO.png"
   },
   {
+   "symbol": "LUMIA",
+   "name": "Lumia",
+   "sigma": 3.74,
+   "from_btc_pct": 15,
+   "verdict": "Oversold",
+   "file": "LUMIA.png"
+  },
+  {
+   "symbol": "FF",
+   "name": "Falcon Finance",
+   "sigma": 3.3,
+   "from_btc_pct": 2,
+   "verdict": "Oversold",
+   "file": "FF.png"
+  },
+  {
    "symbol": "BARD",
    "name": "Lombard",
    "sigma": 2.74,
    "from_btc_pct": 16,
    "verdict": "Neutral",
    "file": "BARD.png"
+  },
+  {
+   "symbol": "OPG",
+   "name": "OpenGradient",
+   "sigma": 2.66,
+   "from_btc_pct": 11,
+   "verdict": "Neutral",
+   "file": "OPG.png"
+  },
+  {
+   "symbol": "PORTO",
+   "name": "FC Porto",
+   "sigma": 2.65,
+   "from_btc_pct": 9,
+   "verdict": "Neutral",
+   "file": "PORTO.png"
   }
  ]
 }

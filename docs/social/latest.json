@@ -1,62 +1,22 @@
 {
- "date": "2026-12-15",
- "generated_at": "2026-12-15T22:56:25.379858+00:00",
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T10:11:17.087756+00:00",
  "assets": [
   {
-   "symbol": "FRAX",
-   "name": "Legacy Frax Dollar",
-   "sigma": 28.29,
-   "from_btc_pct": 5,
-   "verdict": "Overbought",
-   "file": "FRAX.png"
-  },
-  {
-   "symbol": "PNUT",
-   "name": "Peanut the Squirrel",
-   "sigma": 8.46,
-   "from_btc_pct": 30,
-   "verdict": "Oversold",
-   "file": "PNUT.png"
-  },
-  {
-   "symbol": "ARK",
-   "name": "ARK",
-   "sigma": 7.26,
-   "from_btc_pct": 10,
+   "symbol": "VTHO",
+   "name": "VeThor",
+   "sigma": 6.24,
+   "from_btc_pct": 35,
    "verdict": "Neutral",
-   "file": "ARK.png"
+   "file": "VTHO.png"
   },
   {
-   "symbol": "CFG",
-   "name": "Centrifuge",
-   "sigma": 5.07,
-   "from_btc_pct": 19,
-   "verdict": "Oversold",
-   "file": "CFG.png"
-  },
-  {
-   "symbol": "EDEN",
-   "name": "OpenEden",
-   "sigma": 4.16,
-   "from_btc_pct": 3,
+   "symbol": "BARD",
+   "name": "Lombard",
+   "sigma": 2.74,
+   "from_btc_pct": 16,
    "verdict": "Neutral",
-   "file": "EDEN.png"
-  },
-  {
-   "symbol": "LUMIA",
-   "name": "Lumia",
-   "sigma": 3.37,
-   "from_btc_pct": 24,
-   "verdict": "Oversold",
-   "file": "LUMIA.png"
-  },
-  {
-   "symbol": "DODO",
-   "name": "DODO",
-   "sigma": 2.7,
-   "from_btc_pct": 9,
-   "verdict": "Overbought",
-   "file": "DODO.png"
+   "file": "BARD.png"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17T14:40:59.578851+00:00",
+ "generated_at": "2026-12-17T19:25:46.741110+00:00",
  "assets": [
   {
    "symbol": "NOT",
@@ -17,6 +17,30 @@
    "from_btc_pct": 34,
    "verdict": "Neutral",
    "file": "EGLD.png"
+  },
+  {
+   "symbol": "MRNAB",
+   "name": "Moderna (bStocks Tokenized Stock)",
+   "sigma": 3.21,
+   "from_btc_pct": 6,
+   "verdict": "Overbought",
+   "file": "MRNAB.png"
+  },
+  {
+   "symbol": "NMR",
+   "name": "Numeraire",
+   "sigma": 2.74,
+   "from_btc_pct": 21,
+   "verdict": "Neutral",
+   "file": "NMR.png"
+  },
+  {
+   "symbol": "FET",
+   "name": "Artificial Superintelligence Alliance",
+   "sigma": 2.71,
+   "from_btc_pct": 27,
+   "verdict": "Neutral",
+   "file": "FET.png"
   },
   {
    "symbol": "FRAX",

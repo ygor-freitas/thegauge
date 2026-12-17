@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17T19:25:46.741110+00:00",
+ "generated_at": "2026-12-17T23:03:20.939457+00:00",
  "assets": [
   {
    "symbol": "NOT",
@@ -19,12 +19,28 @@
    "file": "EGLD.png"
   },
   {
+   "symbol": "SKY",
+   "name": "Sky",
+   "sigma": 3.51,
+   "from_btc_pct": 26,
+   "verdict": "Neutral",
+   "file": "SKY.png"
+  },
+  {
    "symbol": "MRNAB",
    "name": "Moderna (bStocks Tokenized Stock)",
    "sigma": 3.21,
    "from_btc_pct": 6,
    "verdict": "Overbought",
    "file": "MRNAB.png"
+  },
+  {
+   "symbol": "PROM",
+   "name": "Prom",
+   "sigma": 2.89,
+   "from_btc_pct": 19,
+   "verdict": "Oversold",
+   "file": "PROM.png"
   },
   {
    "symbol": "NMR",

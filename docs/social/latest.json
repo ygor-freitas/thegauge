@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17T07:44:54.824273+00:00",
+ "generated_at": "2026-12-17T14:40:59.578851+00:00",
  "assets": [
   {
    "symbol": "NOT",
@@ -9,6 +9,22 @@
    "from_btc_pct": 18,
    "verdict": "Neutral",
    "file": "NOT.png"
+  },
+  {
+   "symbol": "EGLD",
+   "name": "MultiversX",
+   "sigma": 6.44,
+   "from_btc_pct": 34,
+   "verdict": "Neutral",
+   "file": "EGLD.png"
+  },
+  {
+   "symbol": "FRAX",
+   "name": "Legacy Frax Dollar",
+   "sigma": 2.54,
+   "from_btc_pct": 2,
+   "verdict": "Overbought",
+   "file": "FRAX.png"
   }
  ]
 }

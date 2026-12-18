@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18T19:53:36.688248+00:00",
+ "generated_at": "2026-12-18T23:38:46.129028+00:00",
  "assets": [
   {
    "symbol": "LISTA",
@@ -9,6 +9,14 @@
    "from_btc_pct": 6,
    "verdict": "Overbought",
    "file": "LISTA.png"
+  },
+  {
+   "symbol": "GENIUS",
+   "name": "Genius",
+   "sigma": 5.12,
+   "from_btc_pct": 3,
+   "verdict": "Oversold",
+   "file": "GENIUS.png"
   },
   {
    "symbol": "FF",

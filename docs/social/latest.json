@@ -1,7 +1,15 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-19T08:43:05.437524+00:00",
+ "generated_at": "2026-12-19T14:45:41.058242+00:00",
  "assets": [
+  {
+   "symbol": "MMT",
+   "name": "Momentum",
+   "sigma": 3.35,
+   "from_btc_pct": 8,
+   "verdict": "Overbought",
+   "file": "MMT.png"
+  },
   {
    "symbol": "MORPHO",
    "name": "Morpho",

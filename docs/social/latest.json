@@ -1,38 +1,14 @@
 {
- "date": "2026-12-18",
- "generated_at": "2026-12-18T23:38:46.129028+00:00",
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T08:43:05.437524+00:00",
  "assets": [
   {
-   "symbol": "LISTA",
-   "name": "Lista DAO",
-   "sigma": 7.3,
-   "from_btc_pct": 6,
-   "verdict": "Overbought",
-   "file": "LISTA.png"
-  },
-  {
-   "symbol": "GENIUS",
-   "name": "Genius",
-   "sigma": 5.12,
-   "from_btc_pct": 3,
-   "verdict": "Oversold",
-   "file": "GENIUS.png"
-  },
-  {
-   "symbol": "FF",
-   "name": "Falcon Finance",
-   "sigma": 2.65,
-   "from_btc_pct": 0,
-   "verdict": "Oversold",
-   "file": "FF.png"
-  },
-  {
-   "symbol": "RE",
-   "name": "RE",
-   "sigma": 2.54,
-   "from_btc_pct": 26,
-   "verdict": "Oversold",
-   "file": "RE.png"
+   "symbol": "MORPHO",
+   "name": "Morpho",
+   "sigma": 2.62,
+   "from_btc_pct": 19,
+   "verdict": "Neutral",
+   "file": "MORPHO.png"
   }
  ]
 }

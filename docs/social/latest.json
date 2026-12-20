@@ -1,38 +1,22 @@
 {
- "date": "2026-12-19",
- "generated_at": "2026-12-19T22:03:38.639880+00:00",
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T06:12:46.015120+00:00",
  "assets": [
   {
-   "symbol": "MMT",
-   "name": "Momentum",
-   "sigma": 3.35,
-   "from_btc_pct": 8,
-   "verdict": "Overbought",
-   "file": "MMT.png"
-  },
-  {
-   "symbol": "LISTA",
-   "name": "Lista DAO",
-   "sigma": 2.63,
-   "from_btc_pct": 4,
+   "symbol": "RESOLV",
+   "name": "Resolv",
+   "sigma": 8.89,
+   "from_btc_pct": 16,
    "verdict": "Neutral",
-   "file": "LISTA.png"
+   "file": "RESOLV.png"
   },
   {
-   "symbol": "MORPHO",
-   "name": "Morpho",
-   "sigma": 2.62,
+   "symbol": "EGLD",
+   "name": "MultiversX",
+   "sigma": 3.05,
    "from_btc_pct": 19,
    "verdict": "Neutral",
-   "file": "MORPHO.png"
-  },
-  {
-   "symbol": "WOO",
-   "name": "WOO",
-   "sigma": 2.58,
-   "from_btc_pct": 5,
-   "verdict": "Neutral",
-   "file": "WOO.png"
+   "file": "EGLD.png"
   }
  ]
 }

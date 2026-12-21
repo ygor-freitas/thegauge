@@ -1,46 +1,14 @@
 {
- "date": "2026-12-20",
- "generated_at": "2026-12-20T17:31:44.990398+00:00",
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T05:25:05.530183+00:00",
  "assets": [
   {
-   "symbol": "RESOLV",
-   "name": "Resolv",
-   "sigma": 8.89,
-   "from_btc_pct": 16,
+   "symbol": "DODO",
+   "name": "DODO",
+   "sigma": 2.67,
+   "from_btc_pct": 9,
    "verdict": "Neutral",
-   "file": "RESOLV.png"
-  },
-  {
-   "symbol": "GENIUS",
-   "name": "Genius",
-   "sigma": 5.18,
-   "from_btc_pct": 3,
-   "verdict": "Oversold",
-   "file": "GENIUS.png"
-  },
-  {
-   "symbol": "GNO",
-   "name": "Gnosis",
-   "sigma": 3.83,
-   "from_btc_pct": 29,
-   "verdict": "Oversold",
-   "file": "GNO.png"
-  },
-  {
-   "symbol": "EGLD",
-   "name": "MultiversX",
-   "sigma": 3.05,
-   "from_btc_pct": 19,
-   "verdict": "Neutral",
-   "file": "EGLD.png"
-  },
-  {
-   "symbol": "RWUSD",
-   "name": "RWUSD",
-   "sigma": 2.72,
-   "from_btc_pct": 0,
-   "verdict": "Neutral",
-   "file": "RWUSD.png"
+   "file": "DODO.png"
   }
  ]
 }

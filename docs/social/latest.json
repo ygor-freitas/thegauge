@@ -1,78 +1,22 @@
 {
- "date": "2026-12-21",
- "generated_at": "2026-12-21T21:50:36.692378+00:00",
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T10:02:48.445789+00:00",
  "assets": [
   {
-   "symbol": "HOME",
-   "name": "HOME",
-   "sigma": 44.54,
-   "from_btc_pct": 0,
-   "verdict": "Overbought",
-   "file": "HOME.png"
-  },
-  {
-   "symbol": "KAT",
-   "name": "Katana",
-   "sigma": 6.17,
-   "from_btc_pct": 32,
+   "symbol": "BMT",
+   "name": "Bubblemaps",
+   "sigma": 3.58,
+   "from_btc_pct": 29,
    "verdict": "Neutral",
-   "file": "KAT.png"
+   "file": "BMT.png"
   },
   {
-   "symbol": "ONDO",
-   "name": "Ondo",
-   "sigma": 3.73,
-   "from_btc_pct": 37,
+   "symbol": "BANK",
+   "name": "Lorenzo Protocol",
+   "sigma": 3.14,
+   "from_btc_pct": 17,
    "verdict": "Oversold",
-   "file": "ONDO.png"
-  },
-  {
-   "symbol": "RESOLV",
-   "name": "Resolv",
-   "sigma": 3.63,
-   "from_btc_pct": 20,
-   "verdict": "Oversold",
-   "file": "RESOLV.png"
-  },
-  {
-   "symbol": "SAPIEN",
-   "name": "Sapien",
-   "sigma": 3.08,
-   "from_btc_pct": 11,
-   "verdict": "Neutral",
-   "file": "SAPIEN.png"
-  },
-  {
-   "symbol": "FRAX",
-   "name": "Legacy Frax Dollar",
-   "sigma": 2.91,
-   "from_btc_pct": 0,
-   "verdict": "Overbought",
-   "file": "FRAX.png"
-  },
-  {
-   "symbol": "RWUSD",
-   "name": "RWUSD",
-   "sigma": 2.71,
-   "from_btc_pct": 1,
-   "verdict": "Neutral",
-   "file": "RWUSD.png"
-  },
-  {
-   "symbol": "DODO",
-   "name": "DODO",
-   "sigma": 2.67,
-   "from_btc_pct": 9,
-   "verdict": "Neutral",
-   "file": "DODO.png"
-  },
-  {
-   "symbol": "EGLD",
-   "name": "MultiversX",
-   "sigma": 2.57,
-   "from_btc_pct": 22,
-   "verdict": "Neutral",
-   "file": "EGLD.png"
+   "file": "BANK.png"
   }
  ]
 }

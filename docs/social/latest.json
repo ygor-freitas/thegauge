@@ -1,7 +1,15 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T17:31:28.804704+00:00",
+ "generated_at": "2026-12-22T22:26:17.528757+00:00",
  "assets": [
+  {
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "sigma": 8.56,
+   "from_btc_pct": 6,
+   "verdict": "Neutral",
+   "file": "ZEC.png"
+  },
   {
    "symbol": "MIRA",
    "name": "Mira",
@@ -9,6 +17,14 @@
    "from_btc_pct": 13,
    "verdict": "Neutral",
    "file": "MIRA.png"
+  },
+  {
+   "symbol": "SOMI",
+   "name": "Somnia",
+   "sigma": 4.29,
+   "from_btc_pct": 14,
+   "verdict": "Neutral",
+   "file": "SOMI.png"
   },
   {
    "symbol": "BMT",

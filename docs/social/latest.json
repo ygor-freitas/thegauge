@@ -1,62 +1,22 @@
 {
- "date": "2026-12-22",
- "generated_at": "2026-12-22T22:26:17.528757+00:00",
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T09:51:29.634604+00:00",
  "assets": [
   {
-   "symbol": "ZEC",
-   "name": "Zcash",
-   "sigma": 8.56,
-   "from_btc_pct": 6,
+   "symbol": "DIA",
+   "name": "DIA",
+   "sigma": 19.61,
+   "from_btc_pct": 4,
+   "verdict": "Overbought",
+   "file": "DIA.png"
+  },
+  {
+   "symbol": "TOWNS",
+   "name": "Towns",
+   "sigma": 3.9,
+   "from_btc_pct": 40,
    "verdict": "Neutral",
-   "file": "ZEC.png"
-  },
-  {
-   "symbol": "MIRA",
-   "name": "Mira",
-   "sigma": 4.99,
-   "from_btc_pct": 13,
-   "verdict": "Neutral",
-   "file": "MIRA.png"
-  },
-  {
-   "symbol": "SOMI",
-   "name": "Somnia",
-   "sigma": 4.29,
-   "from_btc_pct": 14,
-   "verdict": "Neutral",
-   "file": "SOMI.png"
-  },
-  {
-   "symbol": "BMT",
-   "name": "Bubblemaps",
-   "sigma": 3.58,
-   "from_btc_pct": 29,
-   "verdict": "Neutral",
-   "file": "BMT.png"
-  },
-  {
-   "symbol": "BANK",
-   "name": "Lorenzo Protocol",
-   "sigma": 3.14,
-   "from_btc_pct": 17,
-   "verdict": "Oversold",
-   "file": "BANK.png"
-  },
-  {
-   "symbol": "GALA",
-   "name": "GALA",
-   "sigma": 2.65,
-   "from_btc_pct": 23,
-   "verdict": "Oversold",
-   "file": "GALA.png"
-  },
-  {
-   "symbol": "KAT",
-   "name": "Katana",
-   "sigma": 2.53,
-   "from_btc_pct": 32,
-   "verdict": "Oversold",
-   "file": "KAT.png"
+   "file": "TOWNS.png"
   }
  ]
 }

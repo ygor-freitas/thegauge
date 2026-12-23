@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23T09:51:29.634604+00:00",
+ "generated_at": "2026-12-23T21:55:15.990623+00:00",
  "assets": [
   {
    "symbol": "DIA",
@@ -17,6 +17,14 @@
    "from_btc_pct": 40,
    "verdict": "Neutral",
    "file": "TOWNS.png"
+  },
+  {
+   "symbol": "TLM",
+   "name": "Alien Worlds",
+   "sigma": 3.07,
+   "from_btc_pct": 32,
+   "verdict": "Neutral",
+   "file": "TLM.png"
   }
  ]
 }

@@ -1,14 +1,14 @@
 {
- "date": "2026-12-24",
- "generated_at": "2026-12-24T21:42:29.524968+00:00",
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T16:30:50.833121+00:00",
  "assets": [
   {
-   "symbol": "GALA",
-   "name": "GALA",
-   "sigma": 5.35,
-   "from_btc_pct": 17,
-   "verdict": "Oversold",
-   "file": "GALA.png"
+   "symbol": "CATI",
+   "name": "Catizen",
+   "sigma": 10.66,
+   "from_btc_pct": 23,
+   "verdict": "Overbought",
+   "file": "CATI.png"
   }
  ]
 }

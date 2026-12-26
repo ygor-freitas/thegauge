@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T07:58:25.307017+00:00",
+ "generated_at": "2026-12-26T14:42:40.183167+00:00",
  "assets": [
   {
    "symbol": "ME",
@@ -9,6 +9,14 @@
    "from_btc_pct": 22,
    "verdict": "Neutral",
    "file": "ME.png"
+  },
+  {
+   "symbol": "ID",
+   "name": "SPACE ID",
+   "sigma": 6.1,
+   "from_btc_pct": 26,
+   "verdict": "Neutral",
+   "file": "ID.png"
   }
  ]
 }

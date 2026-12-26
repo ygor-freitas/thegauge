@@ -1,7 +1,15 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T19:09:35.389135+00:00",
+ "generated_at": "2026-12-26T22:53:55.311666+00:00",
  "assets": [
+  {
+   "symbol": "PSG",
+   "name": "Paris Saint-Germain Fan Token",
+   "sigma": 7.4,
+   "from_btc_pct": 29,
+   "verdict": "Neutral",
+   "file": "PSG.png"
+  },
   {
    "symbol": "DYM",
    "name": "Dymension",
@@ -11,20 +19,36 @@
    "file": "DYM.png"
   },
   {
-   "symbol": "ME",
-   "name": "Magic Eden",
-   "sigma": 6.14,
-   "from_btc_pct": 22,
-   "verdict": "Neutral",
-   "file": "ME.png"
-  },
-  {
    "symbol": "ID",
    "name": "SPACE ID",
    "sigma": 6.1,
    "from_btc_pct": 26,
    "verdict": "Neutral",
    "file": "ID.png"
+  },
+  {
+   "symbol": "ME",
+   "name": "Magic Eden",
+   "sigma": 3.18,
+   "from_btc_pct": 31,
+   "verdict": "Neutral",
+   "file": "ME.png"
+  },
+  {
+   "symbol": "CATI",
+   "name": "Catizen",
+   "sigma": 2.79,
+   "from_btc_pct": 36,
+   "verdict": "Neutral",
+   "file": "CATI.png"
+  },
+  {
+   "symbol": "BAR",
+   "name": "FC Barcelona Fan Token",
+   "sigma": 2.58,
+   "from_btc_pct": 37,
+   "verdict": "Oversold",
+   "file": "BAR.png"
   }
  ]
 }

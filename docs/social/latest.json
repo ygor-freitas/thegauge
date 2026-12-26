@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-25T16:30:50.833121+00:00",
+ "generated_at": "2026-12-26T01:45:55.351194+00:00",
  "assets": [
   {
    "symbol": "CATI",
@@ -9,6 +9,14 @@
    "from_btc_pct": 23,
    "verdict": "Overbought",
    "file": "CATI.png"
+  },
+  {
+   "symbol": "MOVE",
+   "name": "Movement",
+   "sigma": 7.74,
+   "from_btc_pct": 14,
+   "verdict": "Neutral",
+   "file": "MOVE.png"
   }
  ]
 }

@@ -1,7 +1,15 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T14:42:40.183167+00:00",
+ "generated_at": "2026-12-26T19:09:35.389135+00:00",
  "assets": [
+  {
+   "symbol": "DYM",
+   "name": "Dymension",
+   "sigma": 7.03,
+   "from_btc_pct": 21,
+   "verdict": "Neutral",
+   "file": "DYM.png"
+  },
   {
    "symbol": "ME",
    "name": "Magic Eden",

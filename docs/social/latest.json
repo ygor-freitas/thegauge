@@ -1,22 +1,14 @@
 {
- "date": "2026-12-25",
- "generated_at": "2026-12-26T01:45:55.351194+00:00",
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T07:58:25.307017+00:00",
  "assets": [
   {
-   "symbol": "CATI",
-   "name": "Catizen",
-   "sigma": 10.66,
-   "from_btc_pct": 23,
-   "verdict": "Overbought",
-   "file": "CATI.png"
-  },
-  {
-   "symbol": "MOVE",
-   "name": "Movement",
-   "sigma": 7.74,
-   "from_btc_pct": 14,
+   "symbol": "ME",
+   "name": "Magic Eden",
+   "sigma": 6.14,
+   "from_btc_pct": 22,
    "verdict": "Neutral",
-   "file": "MOVE.png"
+   "file": "ME.png"
   }
  ]
 }

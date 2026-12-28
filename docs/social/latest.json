@@ -1,70 +1,14 @@
 {
- "date": "2026-12-26",
- "generated_at": "2026-12-27T02:30:13.012940+00:00",
+ "date": "2026-12-27",
+ "generated_at": "2026-12-28T00:58:57.549866+00:00",
  "assets": [
   {
-   "symbol": "BIGTIME",
-   "name": "Big Time",
-   "sigma": 8.36,
-   "from_btc_pct": 0,
-   "verdict": "Overbought",
-   "file": "BIGTIME.png"
-  },
-  {
-   "symbol": "PSG",
-   "name": "Paris Saint-Germain Fan Token",
-   "sigma": 7.4,
-   "from_btc_pct": 29,
+   "symbol": "VTHO",
+   "name": "VeThor",
+   "sigma": 3.71,
+   "from_btc_pct": 40,
    "verdict": "Neutral",
-   "file": "PSG.png"
-  },
-  {
-   "symbol": "DYM",
-   "name": "Dymension",
-   "sigma": 7.03,
-   "from_btc_pct": 21,
-   "verdict": "Neutral",
-   "file": "DYM.png"
-  },
-  {
-   "symbol": "ID",
-   "name": "SPACE ID",
-   "sigma": 6.1,
-   "from_btc_pct": 26,
-   "verdict": "Neutral",
-   "file": "ID.png"
-  },
-  {
-   "symbol": "SAHARA",
-   "name": "Sahara AI",
-   "sigma": 4.71,
-   "from_btc_pct": 34,
-   "verdict": "Neutral",
-   "file": "SAHARA.png"
-  },
-  {
-   "symbol": "ME",
-   "name": "Magic Eden",
-   "sigma": 3.18,
-   "from_btc_pct": 31,
-   "verdict": "Neutral",
-   "file": "ME.png"
-  },
-  {
-   "symbol": "CATI",
-   "name": "Catizen",
-   "sigma": 2.79,
-   "from_btc_pct": 36,
-   "verdict": "Neutral",
-   "file": "CATI.png"
-  },
-  {
-   "symbol": "BAR",
-   "name": "FC Barcelona Fan Token",
-   "sigma": 2.58,
-   "from_btc_pct": 37,
-   "verdict": "Oversold",
-   "file": "BAR.png"
+   "file": "VTHO.png"
   }
  ]
 }

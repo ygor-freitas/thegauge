@@ -1,14 +1,14 @@
 {
- "date": "2026-12-27",
- "generated_at": "2026-12-28T00:58:57.549866+00:00",
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T08:00:16.991107+00:00",
  "assets": [
   {
-   "symbol": "VTHO",
-   "name": "VeThor",
-   "sigma": 3.71,
-   "from_btc_pct": 40,
+   "symbol": "BEL",
+   "name": "Bella Protocol",
+   "sigma": 3.0,
+   "from_btc_pct": 29,
    "verdict": "Neutral",
-   "file": "VTHO.png"
+   "file": "BEL.png"
   }
  ]
 }

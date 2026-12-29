@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-29T17:40:05.328873+00:00",
+ "generated_at": "2026-12-29T22:53:28.097836+00:00",
  "assets": [
   {
    "symbol": "CETUS",
@@ -41,6 +41,14 @@
    "from_btc_pct": 37,
    "verdict": "Oversold",
    "file": "ID.png"
+  },
+  {
+   "symbol": "YB",
+   "name": "Yield Basis",
+   "sigma": 2.73,
+   "from_btc_pct": 21,
+   "verdict": "Neutral",
+   "file": "YB.png"
   }
  ]
 }

@@ -1,46 +1,30 @@
 {
- "date": "2026-12-28",
- "generated_at": "2026-12-28T18:56:45.903001+00:00",
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T09:50:54.292430+00:00",
  "assets": [
   {
-   "symbol": "BANK",
-   "name": "Lorenzo Protocol",
-   "sigma": 6.15,
-   "from_btc_pct": 15,
+   "symbol": "BANANA",
+   "name": "Banana Gun",
+   "sigma": 6.55,
+   "from_btc_pct": 36,
    "verdict": "Neutral",
-   "file": "BANK.png"
+   "file": "BANANA.png"
   },
   {
    "symbol": "FRAX",
    "name": "Legacy Frax Dollar",
-   "sigma": 4.77,
+   "sigma": 3.85,
    "from_btc_pct": 1,
-   "verdict": "Overbought",
+   "verdict": "Neutral",
    "file": "FRAX.png"
   },
   {
-   "symbol": "HOME",
-   "name": "HOME",
-   "sigma": 3.58,
-   "from_btc_pct": 1,
+   "symbol": "BANK",
+   "name": "Lorenzo Protocol",
+   "sigma": 3.22,
+   "from_btc_pct": 15,
    "verdict": "Overbought",
-   "file": "HOME.png"
-  },
-  {
-   "symbol": "BEL",
-   "name": "Bella Protocol",
-   "sigma": 3.0,
-   "from_btc_pct": 29,
-   "verdict": "Neutral",
-   "file": "BEL.png"
-  },
-  {
-   "symbol": "FOGO",
-   "name": "Fogo",
-   "sigma": 2.89,
-   "from_btc_pct": 29,
-   "verdict": "Oversold",
-   "file": "FOGO.png"
+   "file": "BANK.png"
   }
  ]
 }

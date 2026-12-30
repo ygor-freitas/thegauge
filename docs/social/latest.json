@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30T11:14:56.077744+00:00",
+ "generated_at": "2026-12-30T18:35:51.950621+00:00",
  "assets": [
   {
    "symbol": "RED",
@@ -19,6 +19,14 @@
    "file": "SUPER.png"
   },
   {
+   "symbol": "YB",
+   "name": "Yield Basis",
+   "sigma": 3.89,
+   "from_btc_pct": 16,
+   "verdict": "Neutral",
+   "file": "YB.png"
+  },
+  {
    "symbol": "AVNT",
    "name": "Veranta",
    "sigma": 3.0,
@@ -33,6 +41,14 @@
    "from_btc_pct": 14,
    "verdict": "Neutral",
    "file": "ZAMA.png"
+  },
+  {
+   "symbol": "GENIUS",
+   "name": "Genius",
+   "sigma": 2.84,
+   "from_btc_pct": 5,
+   "verdict": "Neutral",
+   "file": "GENIUS.png"
   },
   {
    "symbol": "TAO",

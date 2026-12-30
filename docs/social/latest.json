@@ -1,54 +1,14 @@
 {
- "date": "2026-12-29",
- "generated_at": "2026-12-29T22:53:28.097836+00:00",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T03:28:50.230573+00:00",
  "assets": [
   {
-   "symbol": "CETUS",
-   "name": "Cetus Protocol",
-   "sigma": 7.82,
-   "from_btc_pct": 21,
-   "verdict": "Neutral",
-   "file": "CETUS.png"
-  },
-  {
-   "symbol": "BANANA",
-   "name": "Banana Gun",
-   "sigma": 6.55,
-   "from_btc_pct": 36,
-   "verdict": "Neutral",
-   "file": "BANANA.png"
-  },
-  {
-   "symbol": "FRAX",
-   "name": "Legacy Frax Dollar",
-   "sigma": 3.85,
-   "from_btc_pct": 1,
-   "verdict": "Neutral",
-   "file": "FRAX.png"
-  },
-  {
-   "symbol": "BANK",
-   "name": "Lorenzo Protocol",
-   "sigma": 3.22,
-   "from_btc_pct": 15,
-   "verdict": "Overbought",
-   "file": "BANK.png"
-  },
-  {
-   "symbol": "ID",
-   "name": "SPACE ID",
-   "sigma": 3.02,
-   "from_btc_pct": 37,
+   "symbol": "AVNT",
+   "name": "Veranta",
+   "sigma": 3.0,
+   "from_btc_pct": 39,
    "verdict": "Oversold",
-   "file": "ID.png"
-  },
-  {
-   "symbol": "YB",
-   "name": "Yield Basis",
-   "sigma": 2.73,
-   "from_btc_pct": 21,
-   "verdict": "Neutral",
-   "file": "YB.png"
+   "file": "AVNT.png"
   }
  ]
 }

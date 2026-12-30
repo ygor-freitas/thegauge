@@ -1,7 +1,23 @@
 {
  "date": "2026-12-30",
- "generated_at": "2026-12-30T03:28:50.230573+00:00",
+ "generated_at": "2026-12-30T11:14:56.077744+00:00",
  "assets": [
+  {
+   "symbol": "RED",
+   "name": "RedStone",
+   "sigma": 31.82,
+   "from_btc_pct": 7,
+   "verdict": "Overbought",
+   "file": "RED.png"
+  },
+  {
+   "symbol": "SUPER",
+   "name": "SuperVerse",
+   "sigma": 5.42,
+   "from_btc_pct": 39,
+   "verdict": "Neutral",
+   "file": "SUPER.png"
+  },
   {
    "symbol": "AVNT",
    "name": "Veranta",
@@ -9,6 +25,22 @@
    "from_btc_pct": 39,
    "verdict": "Oversold",
    "file": "AVNT.png"
+  },
+  {
+   "symbol": "ZAMA",
+   "name": "Zama",
+   "sigma": 2.91,
+   "from_btc_pct": 14,
+   "verdict": "Neutral",
+   "file": "ZAMA.png"
+  },
+  {
+   "symbol": "TAO",
+   "name": "Bittensor",
+   "sigma": 2.63,
+   "from_btc_pct": 35,
+   "verdict": "Neutral",
+   "file": "TAO.png"
   }
  ]
 }

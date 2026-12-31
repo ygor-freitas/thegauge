@@ -1,62 +1,38 @@
 {
- "date": "2026-12-30",
- "generated_at": "2026-12-30T18:35:51.950621+00:00",
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T06:07:00.638315+00:00",
  "assets": [
   {
-   "symbol": "RED",
-   "name": "RedStone",
-   "sigma": 31.82,
-   "from_btc_pct": 7,
+   "symbol": "PROVE",
+   "name": "Succinct",
+   "sigma": 10.01,
+   "from_btc_pct": 23,
+   "verdict": "Neutral",
+   "file": "PROVE.png"
+  },
+  {
+   "symbol": "TURBO",
+   "name": "Turbo",
+   "sigma": 7.7,
+   "from_btc_pct": 38,
+   "verdict": "Neutral",
+   "file": "TURBO.png"
+  },
+  {
+   "symbol": "ENJ",
+   "name": "Enjin Coin",
+   "sigma": 4.12,
+   "from_btc_pct": 24,
    "verdict": "Overbought",
-   "file": "RED.png"
-  },
-  {
-   "symbol": "SUPER",
-   "name": "SuperVerse",
-   "sigma": 5.42,
-   "from_btc_pct": 39,
-   "verdict": "Neutral",
-   "file": "SUPER.png"
-  },
-  {
-   "symbol": "YB",
-   "name": "Yield Basis",
-   "sigma": 3.89,
-   "from_btc_pct": 16,
-   "verdict": "Neutral",
-   "file": "YB.png"
-  },
-  {
-   "symbol": "AVNT",
-   "name": "Veranta",
-   "sigma": 3.0,
-   "from_btc_pct": 39,
-   "verdict": "Oversold",
-   "file": "AVNT.png"
+   "file": "ENJ.png"
   },
   {
    "symbol": "ZAMA",
    "name": "Zama",
-   "sigma": 2.91,
-   "from_btc_pct": 14,
+   "sigma": 3.18,
+   "from_btc_pct": 18,
    "verdict": "Neutral",
    "file": "ZAMA.png"
-  },
-  {
-   "symbol": "GENIUS",
-   "name": "Genius",
-   "sigma": 2.84,
-   "from_btc_pct": 5,
-   "verdict": "Neutral",
-   "file": "GENIUS.png"
-  },
-  {
-   "symbol": "TAO",
-   "name": "Bittensor",
-   "sigma": 2.63,
-   "from_btc_pct": 35,
-   "verdict": "Neutral",
-   "file": "TAO.png"
   }
  ]
 }

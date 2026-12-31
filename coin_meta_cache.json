@@ -128,7 +128,7 @@
   "name": "Ankr Network"
  },
  "ANTB": {
-  "icon": "https://coin-images.coingecko.com/coins/images/102180413/large/antb.png",
+  "icon": "https://coin-images.coingecko.com/coins/images/102180413/large/antb.png?1795575609",
   "name": "Anthropic (bStocks Tokenized Stock)"
  },
  "APE": {
@@ -596,8 +596,8 @@
   "name": "Four"
  },
  "FRAX": {
-  "icon": "https://coin-images.coingecko.com/coins/images/13422/large/LFRAX.png",
-  "name": "Legacy Frax Dollar"
+  "icon": "https://coin-images.coingecko.com/coins/images/13423/large/FRAX_icon.png?1768982703",
+  "name": "Frax (prev. FXS)"
  },
  "FTT": {
   "icon": "https://coin-images.coingecko.com/coins/images/9026/large/F.png",
@@ -1708,7 +1708,7 @@
   "name": "LayerZero"
  },
  "ZRX": {
-  "icon": "https://coin-images.coingecko.com/coins/images/863/large/0x.png",
+  "icon": "https://coin-images.coingecko.com/coins/images/863/large/0x.png?1696501996",
   "name": "0x Protocol"
  },
  "\u5e01\u5b89\u4eba\u751f": {

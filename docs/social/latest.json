@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-31T06:07:00.638315+00:00",
+ "generated_at": "2026-12-31T14:29:52.062231+00:00",
  "assets": [
   {
    "symbol": "PROVE",
@@ -19,6 +19,14 @@
    "file": "TURBO.png"
   },
   {
+   "symbol": "MINA",
+   "name": "Mina Protocol",
+   "sigma": 5.12,
+   "from_btc_pct": 20,
+   "verdict": "Neutral",
+   "file": "MINA.png"
+  },
+  {
    "symbol": "ENJ",
    "name": "Enjin Coin",
    "sigma": 4.12,
@@ -33,6 +41,14 @@
    "from_btc_pct": 18,
    "verdict": "Neutral",
    "file": "ZAMA.png"
+  },
+  {
+   "symbol": "HOME",
+   "name": "HOME",
+   "sigma": 2.57,
+   "from_btc_pct": 1,
+   "verdict": "Neutral",
+   "file": "HOME.png"
   }
  ]
 }

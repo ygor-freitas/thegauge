@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T17:47:49.176434+00:00",
+ "generated_at": "2027-01-01T22:57:16.188920+00:00",
  "assets": [
   {
    "symbol": "BICO",
@@ -25,6 +25,14 @@
    "from_btc_pct": 39,
    "verdict": "Oversold",
    "file": "CVC.png"
+  },
+  {
+   "symbol": "1000CHEEMS",
+   "name": "Cheems Token",
+   "sigma": 2.71,
+   "from_btc_pct": 3,
+   "verdict": "Neutral",
+   "file": "1000CHEEMS.png"
   },
   {
    "symbol": "BANANA",

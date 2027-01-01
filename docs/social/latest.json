@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T09:41:03.642061+00:00",
+ "generated_at": "2027-01-01T17:47:49.176434+00:00",
  "assets": [
   {
    "symbol": "BICO",
@@ -9,6 +9,22 @@
    "from_btc_pct": 27,
    "verdict": "Neutral",
    "file": "BICO.png"
+  },
+  {
+   "symbol": "TURBO",
+   "name": "Turbo",
+   "sigma": 3.56,
+   "from_btc_pct": 27,
+   "verdict": "Neutral",
+   "file": "TURBO.png"
+  },
+  {
+   "symbol": "CVC",
+   "name": "Civic",
+   "sigma": 3.18,
+   "from_btc_pct": 39,
+   "verdict": "Oversold",
+   "file": "CVC.png"
   },
   {
    "symbol": "BANANA",

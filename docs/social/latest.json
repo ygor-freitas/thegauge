@@ -1,46 +1,30 @@
 {
- "date": "2027-01-01",
- "generated_at": "2027-01-01T22:57:16.188920+00:00",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T10:48:20.413331+00:00",
  "assets": [
   {
-   "symbol": "BICO",
-   "name": "Biconomy",
-   "sigma": 7.83,
-   "from_btc_pct": 27,
+   "symbol": "AVNT",
+   "name": "Veranta",
+   "sigma": 8.06,
+   "from_btc_pct": 22,
    "verdict": "Neutral",
-   "file": "BICO.png"
+   "file": "AVNT.png"
   },
   {
-   "symbol": "TURBO",
-   "name": "Turbo",
-   "sigma": 3.56,
-   "from_btc_pct": 27,
+   "symbol": "RWUSD",
+   "name": "RWUSD",
+   "sigma": 4.69,
+   "from_btc_pct": 4,
    "verdict": "Neutral",
-   "file": "TURBO.png"
+   "file": "RWUSD.png"
   },
   {
-   "symbol": "CVC",
-   "name": "Civic",
-   "sigma": 3.18,
-   "from_btc_pct": 39,
-   "verdict": "Oversold",
-   "file": "CVC.png"
-  },
-  {
-   "symbol": "1000CHEEMS",
-   "name": "Cheems Token",
-   "sigma": 2.71,
-   "from_btc_pct": 3,
+   "symbol": "ENJ",
+   "name": "Enjin Coin",
+   "sigma": 2.79,
+   "from_btc_pct": 22,
    "verdict": "Neutral",
-   "file": "1000CHEEMS.png"
-  },
-  {
-   "symbol": "BANANA",
-   "name": "Banana Gun",
-   "sigma": 2.56,
-   "from_btc_pct": 17,
-   "verdict": "Overbought",
-   "file": "BANANA.png"
+   "file": "ENJ.png"
   }
  ]
 }
